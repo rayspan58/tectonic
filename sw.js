@@ -1,9 +1,9 @@
-const CACHE_NAME = 'sudoku-v1';
+const CACHE_NAME = 'tectonic-v1';
 const FILES_TO_CACHE = [
   './',
   './index.html',
   './header.js',
-  './favicon.jpg',
+  './favicon.png',
   './manifest.json'
 ];
 
