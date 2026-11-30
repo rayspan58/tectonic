@@ -3,7 +3,7 @@ const FILES_TO_CACHE = [
   './',
   './index.html',
   './header.js',
-  './favicon.png',
+  './favicon.jpg',
   './manifest.json'
 ];
 
