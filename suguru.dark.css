@@ -1,0 +1,71 @@
+body {
+	background-color: #333;
+	color: rgba(100, 100, 100, 1);
+}
+#container	{
+	margin:auto;
+	text-align:center;
+}
+button,input,select {font-size:14px;color:white;width:120px;margin:10px;padding:10px;border-radius: 20px;border-color:#3f51b5;background-color:#3f51b5;}
+
+table#suguru {
+	margin:auto;
+	border-spacing: 0;
+	border: 2px solid rgba(255, 255, 255, 0.75);
+	z-index:90;
+}
+
+table#controls {
+	margin:auto;
+}
+
+table#suguru tr:first-of-type td {
+	border-top: none;
+}
+
+table#suguru tr:last-of-type td {
+	border-bottom: none;
+}
+
+table#suguru tr td:first-of-type {
+	border-left: none;
+}
+
+table#suguru tr td:last-of-type {
+	border-right: none;
+}
+
+table#suguru td {
+	font-size: 3em;
+	background:#3a3a3a
+	width: 75px;
+	height: 75px;
+	box-sizing: border-box;
+	border: 1px solid rgba(191, 191, 191, 0.2);
+	text-align: center;
+	border-style: outset;
+    background:#3a3a3a;
+	outline:none;
+}
+
+table#suguru td.border-left {
+	border-left: 1px solid rgba(255, 255, 255, 0.75);
+}
+
+table#suguru td.border-top {
+	border-top: 1px solid rgba(255, 255, 255, 0.75);
+}
+
+table#suguru td.border-right {
+	border-right: 1px solid rgba(255, 255, 255, 0.75);
+
+}
+
+table#suguru td.border-bottom {
+	border-bottom: 1px solid rgba(255, 255, 255, 0.75);
+}
+
+.invalid {
+	outline: 3px dashed red;
+	outline-offset: -3px;
+}
