@@ -4,7 +4,7 @@
 
     const header   = document.createElement("header");
     const level    = document.createElement("level");
-	const svg = document.getElementById('svg')
+const svg = document.getElementById('svg')
     const titleEl  = document.createElement("span");
     const rightBox = document.createElement("div");
     const time     = document.createElement("time");
@@ -25,7 +25,6 @@
   font-size: 15px;
   box-sizing: border-box;
   flex-shrink: 0;
-gap:0;
 `;
 
 level.style.cssText = `
@@ -40,6 +39,7 @@ titleEl.style.cssText = `
   display: inline-flex !important;
   align-items: center !important;
   margin: 0 !important;
+  margin-left:20px !important;
   padding: 0 !important;
   font-weight: 500 !important;
   white-space: nowrap !important;
@@ -57,8 +57,32 @@ rightBox.style.cssText = `
     clockBox.style.cssText = `display:flex; align-items:center; color:${headerColor} !important;`;
     // Maak een functie waarmee elk spel een eigen <select> in het midden kan zetten
 
+      const select = document.createElement("select");
+      const options= [{value: "1", label: "Level 1"},{value: "2", label: "Level 2"},{value: "3", label: "Level 3"},{value: "4", label: "Level 4"},{value: "5", label: "Level 5"},{value: "6", label: "Level 6"}];
+      select.style.cssText = `
+        background: transparent;
+        width: auto;
+        border: none;
+        color: inherit;
+        font-family: inherit;
+        font-size: 15px;
+        padding: 2px 4px;
+        outline: none;
+        cursor: pointer;
+      `;
+		options.forEach((opt, index) => {
+        const optionEl = document.createElement("option");
+        // Ondersteunt zowel simpele tekst ("Level 1") als objecten ({ value: "1", label: "Level 1" })
+        optionEl.value = typeof opt === "object" ? opt.value : opt;
+        optionEl.textContent = typeof opt === "object" ? opt.label : opt;
+        optionEl.style.backgroundColor = "#333333";
+        optionEl.style.color = "#ffffff";
+        select.append(optionEl);
+      });
+
     // Zet de paginatitel in het midden
     titleEl.textContent = document.title || "";
+	titleEl.append(select)
 
     // Analoge klok SVG
     clockBox.innerHTML = `
